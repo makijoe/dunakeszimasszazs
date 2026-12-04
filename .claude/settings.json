@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Cogny_Dunakeszi_Masszazs__cogny_status",
+      "mcp__Cogny_Dunakeszi_Masszazs__list_integrations",
+      "mcp__Cogny_Dunakeszi_Masszazs__get_context_tree_overview",
+      "mcp__Cogny_Dunakeszi_Masszazs__browse_context_tree",
+      "mcp__Cogny_Dunakeszi_Masszazs__read_context_node",
+      "mcp__Cogny_Dunakeszi_Masszazs__search_context",
+      "mcp__Cogny_Dunakeszi_Masszazs__list_tickets",
+      "mcp__Cogny_Dunakeszi_Masszazs__get_ticket",
+      "mcp__Cogny_Dunakeszi_Masszazs__list_findings",
+      "mcp__Cogny_Dunakeszi_Masszazs__get_finding",
+      "mcp__Cogny_Dunakeszi_Masszazs__get_site",
+      "mcp__Cogny_Dunakeszi_Masszazs__get_site_logs",
+      "mcp__Cogny_Dunakeszi_Masszazs__get_queue_status",
+      "mcp__Cogny_Dunakeszi_Masszazs__get_brand_kit",
+      "mcp__Cogny_Dunakeszi_Masszazs__get_next_task",
+      "mcp__Cogny_Dunakeszi_Masszazs__list_automations",
+      "mcp__Cogny_Dunakeszi_Masszazs__list_integration_tools",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Search_Console__tool_list_properties",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Search_Console__tool_get_search_analytics",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Search_Console__tool_get_sitemaps",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Search_Console__tool_get_striking_distance_queries",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Search_Console__tool_inspect_url",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Analytics_4__tool_list_account_summaries",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Analytics_4__tool_run_report",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Analytics_4__tool_run_realtime_report",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Analytics_4__tool_get_metadata",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Analytics_4__tool_get_property",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Analytics_4__tool_list_data_streams",
+      "mcp__Cogny_Dunakeszi_Masszazs__mcp__Google_Analytics_4__tool_list_conversion_events",
+      "mcp__Vercel__list_deployments",
+      "mcp__Vercel__get_deployment",
+      "mcp__Vercel__get_runtime_errors",
+      "mcp__Vercel__list_deployment_events",
+      "mcp__Google_Drive__search_files",
+      "Bash(cd app && npm run lint)",
+      "Bash(cd app && npx tsc --noEmit)"
+    ]
+  }
+}
