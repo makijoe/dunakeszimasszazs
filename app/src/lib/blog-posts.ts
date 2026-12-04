@@ -14,7 +14,7 @@ export type BlogPost = {
   /** Related treatment slug from services.ts */
   serviceId?: string;
   /** Category tag for blog filter */
-  tag?: 'relaxacio' | 'fajdalom' | 'szepseg' | 'utmutato';
+  tag?: 'masszazs' | 'kineziologia' | 'bemer' | 'nyirokmasszazs';
   seoTitle: string;
   seoDescription: string;
   blocks: BlogBlock[];
