@@ -325,7 +325,7 @@ function HeroSection() {
                 Masszázs Dunakeszin – testi-lelki feltöltődés
               </h1>
               <p className="text-xl sm:text-2xl lg:text-3xl font-medium text-[#B87333]">
-                Angyali Szalon · Makra Edina masszőr
+                Angyali Szalon · Makra Edina okleveles gyógymasszőr
               </p>
 
               <p className="text-base sm:text-lg text-[#635241] max-w-lg leading-relaxed mt-2">
@@ -1431,7 +1431,7 @@ function AboutSection() {
             </div>
 
             <div className="flex flex-wrap gap-2 pt-2">
-              {['Okleveles masszőr', 'Kineziológus', 'Gépi nyirokmasszázs', 'BEMER terapeuta', 'TV2 & RTL szereplő'].map((badge) => (
+              {['Okleveles gyógymasszőr', 'Kineziológus', 'Gépi nyirokmasszázs', 'BEMER terapeuta', 'TV2 & RTL szereplő'].map((badge) => (
                 <span key={badge} className="px-3 py-1 bg-[#D4854A]/10 text-[#D4854A] text-xs font-medium rounded-full">
                   {badge}
                 </span>
@@ -1444,7 +1444,7 @@ function AboutSection() {
               </div>
               <div>
                 <p className="font-semibold text-[#4A3F35]">Makra Edina</p>
-                <p className="text-sm text-[#635241]">Masszőr · Kineziológus · Angyali Szalon</p>
+                <p className="text-sm text-[#635241]">Gyógymasszőr · Kineziológus · Angyali Szalon</p>
               </div>
             </div>
           </div>

@@ -57,6 +57,15 @@ function BlogBody({ post }: { post: BlogPost }) {
             </ul>
           );
         }
+        if (block.type === 'richtext') {
+          return (
+            <p
+              key={index}
+              className="text-[#4A3F35] text-base sm:text-lg"
+              dangerouslySetInnerHTML={{ __html: block.html }}
+            />
+          );
+        }
         return (
           <p key={index} className="text-[#4A3F35] text-base sm:text-lg">
             {block.text}
