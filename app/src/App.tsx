@@ -2753,6 +2753,18 @@ function App() {
     };
   }, []);
 
+  useEffect(() => {
+    return onNavigate(() => {
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      const g = (window as any).gtag;
+      if (typeof g === 'function') {
+        g('config', 'G-GPBVK15P0N', {
+          page_path: window.location.pathname + window.location.search,
+        });
+      }
+    });
+  }, []);
+
   // Scroll to top when opening a sub-page (before paint).
   useLayoutEffect(() => {
     if (

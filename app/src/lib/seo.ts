@@ -39,7 +39,7 @@ export type SeoConfig = {
 };
 
 export const META_DESCRIPTION =
-  'Makra Edina masszőr, Dunakeszi. Relaxáló masszázs, nyirokmasszázs, kineziológia, BEMER kezelés. RTL & TV2. Foglalj időpontot online!';
+  'Makra Edina okleveles masszőr · 4,9 ⭐ · 15 000 Ft/60 perc · Relaxáló masszázs, nyirokmasszázs, kineziológia, BEMER Dunakeszin. RTL & TV2. Foglalj online!';
 
 export const HOME_SEO: SeoConfig = {
   title: `${SITE_NAME} | ${SITE_TAGLINE}`,
