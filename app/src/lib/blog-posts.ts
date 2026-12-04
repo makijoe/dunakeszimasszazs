@@ -3,7 +3,8 @@ import rawPosts from '@/data/blog-posts.json';
 export type BlogBlock =
   | { type: 'p'; text: string }
   | { type: 'h2'; text: string }
-  | { type: 'ul'; items: string[] };
+  | { type: 'ul'; items: string[] }
+  | { type: 'richtext'; html: string };
 
 export type BlogPost = {
   slug: string;
@@ -14,7 +15,7 @@ export type BlogPost = {
   /** Related treatment slug from services.ts */
   serviceId?: string;
   /** Category tag for blog filter */
-  tag?: 'relaxacio' | 'fajdalom' | 'szepseg' | 'utmutato';
+  tag?: 'masszazs' | 'kineziologia' | 'bemer' | 'nyirokmasszazs';
   seoTitle: string;
   seoDescription: string;
   blocks: BlogBlock[];
@@ -54,6 +55,7 @@ export function countBlogWords(post: BlogPost): number {
     ...post.blocks.flatMap((b) => {
       if (b.type === 'p' || b.type === 'h2') return [b.text];
       if (b.type === 'ul') return b.items;
+      if (b.type === 'richtext') return [b.html.replace(/<[^>]*>/g, ' ')];
       return [];
     }),
   ];
