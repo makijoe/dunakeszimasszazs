@@ -2758,13 +2758,25 @@ function App() {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const g = (window as any).gtag;
       if (typeof g === 'function') {
-        g('config', 'G-GPBVK15P0N', {
+        g('event', 'page_view', {
           page_path: window.location.pathname + window.location.search,
+          page_location: window.location.href,
+          page_title: document.title,
         });
       }
     });
     return () => { cleanup(); };
   }, []);
+
+  useEffect(() => {
+    if (route === 'booking-success') {
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      const g = (window as any).gtag;
+      if (typeof g === 'function') {
+        g('event', 'generate_lead', { event_category: 'booking', currency: 'HUF' });
+      }
+    }
+  }, [route]);
 
   // Scroll to top when opening a sub-page (before paint).
   useLayoutEffect(() => {
