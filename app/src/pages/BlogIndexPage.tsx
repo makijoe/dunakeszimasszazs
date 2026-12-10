@@ -54,9 +54,9 @@ function goTo(slug: string, e: React.MouseEvent) {
   navigateTo(getBlogPath(slug));
 }
 
-function CardLink({ slug, children, className }: { slug: string; children: React.ReactNode; className?: string }) {
+function CardLink({ slug, children, className, style }: { slug: string; children: React.ReactNode; className?: string; style?: React.CSSProperties }) {
   return (
-    <a href={getBlogPath(slug)} onClick={(e) => goTo(slug, e)} className={className}>
+    <a href={getBlogPath(slug)} onClick={(e) => goTo(slug, e)} className={className} style={style}>
       {children}
     </a>
   );

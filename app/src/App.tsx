@@ -2754,7 +2754,7 @@ function App() {
   }, []);
 
   useEffect(() => {
-    return onNavigate(() => {
+    const cleanup = onNavigate(() => {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const g = (window as any).gtag;
       if (typeof g === 'function') {
@@ -2763,6 +2763,7 @@ function App() {
         });
       }
     });
+    return () => { cleanup(); };
   }, []);
 
   // Scroll to top when opening a sub-page (before paint).
